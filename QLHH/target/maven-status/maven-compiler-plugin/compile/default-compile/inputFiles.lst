@@ -1,0 +1,13 @@
+D:\java\QLHH\src\main\java\com\mycompany\qlhh\QLHH.java
+D:\java\QLHH\src\main\java\Controller\HangHoaController.java
+D:\java\QLHH\src\main\java\Controller\LoaiHangController.java
+D:\java\QLHH\src\main\java\Data\DataConnection.java
+D:\java\QLHH\src\main\java\Model\HangHoa.java
+D:\java\QLHH\src\main\java\Model\LoaiHang.java
+D:\java\QLHH\src\main\java\Repository\HangHoaRepository.java
+D:\java\QLHH\src\main\java\Repository\LoaiHangRepository.java
+D:\java\QLHH\src\main\java\Service\HangHoaService.java
+D:\java\QLHH\src\main\java\Service\LoaiHangService.java
+D:\java\QLHH\src\main\java\View\HangHoaView.java
+D:\java\QLHH\src\main\java\View\LoaiHangView.java
+D:\java\QLHH\src\main\java\View\MainFormView.java

@@ -1,0 +1,15 @@
+Service\LoaiHangService.class
+Controller\HangHoaController$1.class
+Controller\LoaiHangController$1.class
+com\mycompany\qlhh\QLHH.class
+Controller\HangHoaController.class
+View\LoaiHangView.class
+Data\DataConnection.class
+Model\LoaiHang.class
+Repository\LoaiHangRepository.class
+Controller\LoaiHangController.class
+Repository\HangHoaRepository.class
+Model\HangHoa.class
+Service\HangHoaService.class
+View\HangHoaView.class
+View\MainFormView.class
